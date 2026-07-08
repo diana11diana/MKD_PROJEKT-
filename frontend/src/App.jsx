@@ -46,7 +46,7 @@ function Header() {
           color="inherit"
           sx={{ flexGrow: 1, fontFamily: 'Georgia, serif', textDecoration: 'none' }}
         >
-          DIANA
+          DANCE SCHOOL
         </Typography>
         {user ? (
           <Stack direction="row" spacing={1}>
